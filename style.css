@@ -1,0 +1,241 @@
+/* ===============================
+   Variáveis de tema (claro padrão)
+================================= */
+:root {
+  --bg: #f5f7fb;
+  --surface: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --border: #e5e7eb;
+  --header: #111827;
+  --header-text: #ffffff;
+  --ok: #166534;
+  --erro: #b91c1c;
+}
+
+/* Tema escuro */
+body.dark {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --text: #e5e7eb;
+  --muted: #cbd5e1;
+  --primary: #60a5fa;
+  --primary-hover: #3b82f6;
+  --border: #334155;
+  --header: #020617;
+  --header-text: #f8fafc;
+  --ok: #86efac;
+  --erro: #fca5a5;
+}
+
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+/* Header fixo */
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: var(--header);
+  color: var(--header-text);
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.nav-wrap {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.logo {
+  color: var(--header-text);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* Menu desktop */
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  color: var(--header-text);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+/* Botões */
+.theme-btn,
+.menu-btn,
+form button {
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.theme-btn {
+  background: #374151;
+  color: #fff;
+  padding: 8px 12px;
+}
+
+.menu-btn {
+  display: none;
+  background: #374151;
+  color: #fff;
+  padding: 8px 10px;
+}
+
+/* Seções */
+.section {
+  min-height: 100vh;
+  padding: 96px 0 32px;
+  scroll-margin-top: 80px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+h1, h2 {
+  margin-bottom: 12px;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+.projetos li {
+  margin-bottom: 8px;
+}
+
+.projetos a {
+  color: var(--primary);
+}
+
+.projetos a:hover {
+  color: var(--primary-hover);
+}
+
+/* Formulário */
+form {
+  max-width: 560px;
+  display: grid;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+label {
+  font-weight: 600;
+}
+
+input,
+textarea {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+  font: inherit;
+  background: transparent;
+  color: var(--text);
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid var(--primary);
+  border-color: transparent;
+}
+
+form button {
+  margin-top: 6px;
+  padding: 10px 14px;
+  background: var(--primary);
+  color: #fff;
+}
+
+form button:hover {
+  background: var(--primary-hover);
+}
+
+.msg {
+  margin-top: 12px;
+  font-weight: 700;
+}
+
+.msg.ok {
+  color: var(--ok);
+}
+
+.msg.erro {
+  color: var(--erro);
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+  .menu-btn {
+    display: inline-block;
+  }
+
+  .menu {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    width: 100%;
+    background: var(--header);
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .menu li {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .menu a {
+    display: block;
+    padding: 12px 16px;
+  }
+
+  .menu.open {
+    display: flex;
+  }
+}

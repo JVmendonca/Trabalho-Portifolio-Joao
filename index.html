@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio pessoal de João Vitor" />
+  <title>Portfólio | João Vitor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Cabeçalho fixo com menu visível em todo o site -->
+  <header class="header">
+    <div class="container nav-wrap">
+      <a class="logo" href="#sobre">João Vitor Mendonça da Silva</a>
+
+      <!-- Botão menu mobile -->
+      <button id="menuBtn" class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav aria-label="Menu principal">
+        <ul id="menuList" class="menu">
+          <li><a href="#sobre">Sobre mim</a></li>
+          <li><a href="#formacao">Formação</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botão para alternar tema claro/escuro -->
+      <button id="temaBtn" class="theme-btn" type="button" aria-label="Alternar tema">
+        🌙 Tema
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Seção Sobre -->
+    <section id="sobre" class="section">
+      <div class="container card">
+        <h1>Sobre mim</h1>
+        <p>
+          Desenvolvedor Full-Stack cursando Engenharia de Software na Universidade Uninter. Tenho grande interesse em desenvolvimento de aplicações escaláveis, automação e otimização de desempenho, sempre buscando seguir as melhores práticas, como código limpo. Sou proativo, colaborativo e focado em resultados, com excelentes habilidades de resolução de problemas e um desejo constante de crescimento. Fluente em português, com proficiência intermediária em inglês. 
+        </p>
+        <p>
+          Hobbies: tecnologia, música, jogos e estudo contínuo.
+        </p>
+      </div>
+    </section>
+
+    <!-- Seção Formação -->
+    <section id="formacao" class="section">
+      <div class="container card">
+        <h2>Formação</h2>
+        <ul>
+          <li><strong>Curso:</strong> Engenharia de Software - UNINTER</li>
+          <li><strong>Cursos complementares:</strong> python do basico ao avançado, C#/.NET do basico ao avnçado</li>
+          <li><strong>Idiomas:</strong> Português (nativo), Inglês (intermediário)</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Seção Portfólio -->
+    <section id="portfolio" class="section">
+      <div class="container card">
+        <h2>Portfólio</h2>
+        <p>Projetos já realizados:</p>
+        <ul class="projetos">
+          <li>
+            <strong>Projeto 1 - Sistema de Controle De Despesas</strong> —
+            <a href="https://github.com/JVmendonca/Financas" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+          </li>
+          <li>
+            <strong>Projeto 2 - E-Comerce Otica Gireh</strong> —
+            <a href="https://github.com/JVmendonca/E_comerce" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Seção Contato (obrigatória) -->
+    <section id="contato" class="section">
+      <div class="container card">
+        <h2>Contato</h2>
+
+        <!-- Formulário com validação via JavaScript -->
+        <form id="formContato" novalidate>
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" placeholder="Digite seu nome" />
+
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="Digite seu e-mail" />
+
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem"></textarea>
+
+          <button type="submit">Enviar</button>
+        </form>
+
+        <!-- Mensagens de feedback da validação -->
+        <p id="msg" class="msg" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
